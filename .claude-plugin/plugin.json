@@ -1,0 +1,1 @@
+{ "name": "claude-rail", "version": "0.1.0", "description": "Eigene Seitenleiste mit Widgets: Environment, Context und Befehle der letzten Antwort zum Kopieren.", "types": "./types/index.d.ts" }
